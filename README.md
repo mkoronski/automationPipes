@@ -2,7 +2,7 @@
 
 Node-based editor for pipelines in the browser.
 
-https://github.com/user-attachments/assets/82cb5699-1bdd-4fc9-8571-3cc584373d10
+https://github.com/user-attachments/assets/a1e62402-ab82-4e47-b98f-caa2011f6754
 
 ![Left to right, light theme](docs/images/light-left-to-right.png)
 
