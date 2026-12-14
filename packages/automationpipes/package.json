@@ -1,7 +1,7 @@
 {
   "name": "automationpipes",
   "version": "0.1.0",
-  "description": "Canvas editor for drawing pipelines. Mount it on any element. A React launcher is included for configuration.",
+  "description": "Node-based editor for pipelines in the browser.",
   "license": "GPL-3.0-only",
   "author": "mkoronski",
   "type": "module",
@@ -27,12 +27,12 @@
   },
   "homepage": "https://github.com/mkoronski/automationpipes#readme",
   "keywords": [
-    "pixijs",
+    "node-editor",
     "pipeline",
-    "automation",
-    "canvas",
-    "editor",
-    "framework-agnostic"
+    "diagram",
+    "graph",
+    "workflow",
+    "canvas"
   ],
   "peerDependencies": {
     "pixi.js": "^8.6.0"

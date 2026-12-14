@@ -1,22 +1,24 @@
 # Automation Pipes
 
-A canvas for drawing pipelines. The library only displays and edits a document: tiles, connections, the camera, and the menus on top of the canvas. What a tile means is a catalog the host passes in. The default catalog is a neutral stand-in (schedule, interval, event, note, output) so the canvas can be opened before a real catalog exists.
+Node-based editor for pipelines in the browser.
 
-Menus, the time picker, and the text dialog sit on top of the canvas as ordinary HTML, so they stay sharp in any UI toolkit. React is not a dependency of the library. The repository includes a React launcher that exposes the configuration surface.
+![Left to right, light theme](docs/images/light-left-to-right.png)
 
-## Screenshots
+You define the nodes. The editor draws them, lets people connect and edit them, and hands you back a JSON document. It is not tied to React. A small React launcher is included so you can try the options.
 
-The pictures below are the included launcher, loaded with the sample document.
+## Features
 
-**Left to right, light theme.** Configured tiles are green. A tile that is missing a source or a required field is red. The node between two *when* tiles is the flow control for that connection.
+- Custom node types, sources, and fields
+- Select lists, a time picker, and a text dialog
+- Pan, zoom, and fit-to-view
+- Light and dark theme
+- Left to right, top to bottom, and radial layout
+- Read-only mode
+- Import and export as JSON
 
-![Left-to-right layout in the light theme](docs/images/light-left-to-right.png)
+A finished node is green. A node that is still missing something is red.
 
-**Top to bottom, dark theme.** The same document, with the layout and palette switched from the side panel. Drag the background to pan. Pinch or hold Ctrl/⌘ and scroll to zoom, then use Fit view to frame every pipeline again.
-
-![Top-to-bottom layout in the dark theme](docs/images/dark-top-to-bottom.png)
-
-A third built-in layout, **From the center**, places each pipeline on a ring around its root. Spacing between tiles (`flow`), siblings, and pipelines is editable from the same panel.
+![Top to bottom, dark theme](docs/images/dark-top-to-bottom.png)
 
 ## What the canvas shows
 
