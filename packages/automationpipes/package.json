@@ -1,7 +1,7 @@
 {
   "name": "automationpipes",
   "version": "0.1.0",
-  "description": "Framework-agnostic PixiJS editor for drawing and editing automation pipelines. Mount it on any DOM element; React is only used by the included launcher.",
+  "description": "Canvas editor for drawing pipelines. Mount it on any element. A React launcher is included for configuration.",
   "license": "GPL-3.0-only",
   "author": "mkoronski",
   "type": "module",

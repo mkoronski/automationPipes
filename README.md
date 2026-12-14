@@ -2,7 +2,7 @@
 
 A canvas for drawing pipelines. The library only displays and edits a document: tiles, connections, the camera, and the menus on top of the canvas. What a tile means is a catalog the host passes in. The default catalog is a neutral stand-in (schedule, interval, event, note, output) so the canvas can be opened before a real catalog exists.
 
-The graph is drawn with [PixiJS](https://pixijs.com). Menus, the time picker, and the text dialog are plain DOM, so they stay sharp in any UI toolkit. React is not a dependency of the library. The repository includes a React launcher that exposes the configuration surface.
+Menus, the time picker, and the text dialog sit on top of the canvas as ordinary HTML, so they stay sharp in any UI toolkit. React is not a dependency of the library. The repository includes a React launcher that exposes the configuration surface.
 
 ## Screenshots
 
