@@ -189,7 +189,7 @@ npm run lint         # eslint
 npm run typecheck    # tsc for the library, including the tests
 ```
 
-A pull request into `main` has to pass lint, test, and build, and it needs an approval, before it can be merged.
+Every pull request, and every push to `main`, runs lint, test, and build.
 
 The library build is Vite in library mode: one ESM entry, PixiJS left external, declarations rolled into `dist/index.d.ts`. The launcher is a separate Vite + React application and is not part of the published entry.
 
