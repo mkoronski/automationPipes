@@ -187,9 +187,10 @@ npm run preview      # production build of the launcher
 npm test             # unit tests for the document, catalog, and layouts
 npm run lint         # eslint
 npm run typecheck    # tsc for the library, including the tests
+npx changeset        # describe a version bump for this pull request
 ```
 
-Every pull request, and every push to `main`, runs lint, test, and build.
+Every pull request, and every push to `main`, runs lint, test, and build. A pull request that changes the library also needs a changeset.
 
 The library build is Vite in library mode: one ESM entry, PixiJS left external, declarations rolled into `dist/index.d.ts`. The launcher is a separate Vite + React application and is not part of the published entry.
 
@@ -198,6 +199,18 @@ packages/automationpipes   the library
 apps/launcher              React configuration shell
 docs/images                screenshots used above
 ```
+
+## Versioning
+
+Versions follow semantic versioning. The number in `packages/automationpipes/package.json` moves only in a release pull request, together with [the changelog](packages/automationpipes/CHANGELOG.md).
+
+A change to the library, other than tests, needs a changeset:
+
+```bash
+npx changeset
+```
+
+That asks whether the change is a patch, a minor, or a major, and writes a short note under `.changeset/`. Merging the pull request to `main` opens a **Version Packages** pull request that consumes those notes. Merging that pull request tags `vX.Y.Z` and publishes a GitHub release. The package is not published to npm.
 
 ## License
 
