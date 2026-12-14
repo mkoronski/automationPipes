@@ -1,4 +1,4 @@
-import { CanvasTextMetrics, TextStyle } from 'pixi.js';
+import { CanvasTextMetrics, type TextStyle } from 'pixi.js';
 
 const ELLIPSIS = '…';
 

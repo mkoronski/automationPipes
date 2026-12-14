@@ -374,7 +374,7 @@ export class EdgeView {
     }
 
     this.line.alpha = alpha;
-    const [p0, p1, p2, p3] = this.curve as [Point, Point, Point, Point];
+    const [p0, p1, p2, p3] = this.curve;
 
     if (this.node) {
       this.node.setVertical(Math.abs(p3.y - p0.y) > Math.abs(p3.x - p0.x));

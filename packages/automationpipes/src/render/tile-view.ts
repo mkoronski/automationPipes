@@ -865,7 +865,7 @@ export class TileView {
       this.networkLabel.tint = p.textMuted;
       this.networkLabel.alpha = 0.85;
     }
-    const sprites = new Map(this.scopeIconSprites.map((s) => [s.option.id as string, s]));
+    const sprites = new Map(this.scopeIconSprites.map((s) => [s.option.id, s]));
     const step = SCOPE_ICON + SCOPE_ICON_GAP;
 
     for (const layer of this.scopeLayers(h)) {

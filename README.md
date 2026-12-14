@@ -184,7 +184,12 @@ npm run dev          # launcher at http://localhost:5173
 npm run build        # library (ESM + .d.ts) and the launcher
 npm run build:lib    # packages/automationpipes/dist only
 npm run preview      # production build of the launcher
+npm test             # unit tests for the document, catalog, and layouts
+npm run lint         # eslint
+npm run typecheck    # tsc for the library, including the tests
 ```
+
+A pull request into `main` has to pass lint, test, and build, and it needs an approval, before it can be merged.
 
 The library build is Vite in library mode: one ESM entry, PixiJS left external, declarations rolled into `dist/index.d.ts`. The launcher is a separate Vite + React application and is not part of the published entry.
 

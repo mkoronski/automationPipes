@@ -13,6 +13,17 @@
     "dev": "npm run dev -w automationpipes-launcher",
     "build": "npm run build -w automationpipes && npm run build -w automationpipes-launcher",
     "build:lib": "npm run build -w automationpipes",
-    "preview": "npm run preview -w automationpipes-launcher"
+    "preview": "npm run preview -w automationpipes-launcher",
+    "test": "npm run test -w automationpipes",
+    "lint": "eslint .",
+    "typecheck": "tsc -p packages/automationpipes/tsconfig.eslint.json --noEmit && tsc -p apps/launcher --noEmit"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^26.6.12",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "typescript-eslint": "^8.75.0"
   }
 }
