@@ -1,0 +1,18 @@
+{
+  "name": "automationpipes-workspace",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w automationpipes-launcher",
+    "build": "npm run build -w automationpipes && npm run build -w automationpipes-launcher",
+    "build:lib": "npm run build -w automationpipes",
+    "preview": "npm run preview -w automationpipes-launcher"
+  }
+}

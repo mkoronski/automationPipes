@@ -1,0 +1,50 @@
+{
+  "name": "automationpipes",
+  "version": "0.1.0",
+  "description": "Framework-agnostic PixiJS editor for drawing and editing automation pipelines. Mount it on any DOM element; React is only used by the included launcher.",
+  "license": "GPL-3.0-only",
+  "author": "mkoronski",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mkoronski/automationpipes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mkoronski/automationpipes/issues"
+  },
+  "homepage": "https://github.com/mkoronski/automationpipes#readme",
+  "keywords": [
+    "pixijs",
+    "pipeline",
+    "automation",
+    "canvas",
+    "editor",
+    "framework-agnostic"
+  ],
+  "peerDependencies": {
+    "pixi.js": "^8.6.0"
+  },
+  "devDependencies": {
+    "pixi.js": "^8.23.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0",
+    "vite-plugin-dts": "^4.5.0"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  }
+}
