@@ -2,6 +2,8 @@
 
 Node-based editor for pipelines in the browser.
 
+https://github.com/user-attachments/assets/82cb5699-1bdd-4fc9-8571-3cc584373d10
+
 ![Left to right, light theme](docs/images/light-left-to-right.png)
 
 You define the nodes. The editor draws them, lets people connect and edit them, and hands you back a JSON document. It is not tied to React. A small React launcher is included so you can try the options.
